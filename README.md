@@ -6,7 +6,7 @@
 
 📍 Tallinn, Estonia
 
-[![CV](https://img.shields.io/badge/📄_View_my_CV-2457d6?style=for-the-badge)](https://dmytrotrutenko.github.io/dt-kessel/)
+[![CV](https://img.shields.io/badge/📄_View_my_CV-2457d6?style=for-the-badge)](https://dmytrotrutenko.github.io/dmytrotrutenko/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dmytro.trutenko@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dtjs)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kesselino)
@@ -85,19 +85,6 @@ I like improving performance, structuring codebases and working in cross-functio
 
 **Practices:** Feature-Sliced Design · Performance optimization · Code splitting · Refactoring · Code review · Accessibility (a11y) · Cross-browser compatibility · SEO
 
-## 🛠 Projects
-
-- **[Currency Exchange](https://github.com/dmytrotrutenko/me-tlnk-test-task)** — A single-page currency converter with fresh exchange-rate quotes, conversion history and explicit loading/error states.<br>
-  **Stack:** React 18, TypeScript, Vite, SCSS Modules, decimal.js, Vitest, Testing Library.
-- **[PlankTime](https://github.com/dmytrotrutenko/PlankTime)** — A shared year-long plank and push-up tracker with results saved to Supabase and visible to a partner.<br>
-  **Stack:** React 18, TypeScript, Vite, Tailwind CSS, Supabase (Postgres, PostgREST, RLS).
-- **[Architectural Relighting Experiments](https://github.com/dmytrotrutenko/architectural-relighting-experiments)** — An evaluation of image-relighting tools for changing light while preserving architectural scene geometry.<br>
-  **Tools:** FLUX.2 Klein, Qwen-Image-Edit Relight LoRA, IC-Light, ComfyUI.
-- **[Social-React](https://github.com/dmytrotrutenko/Social-React)** — A React-based social network project, “Duckbook.”<br>
-  **Stack:** React 16, Redux, Redux Thunk, React Router, Axios.
-- **[educake](https://github.com/dmytrotrutenko/educake)** — A multilingual web app aggregating higher-education institutions in Estonia. [Demo](https://dmytrotrutenko.github.io/educake/)<br>
-  **Stack:** React 16, React Router, Bootstrap 4, Sass, Axios, counterpart, react-translate-component.
-
 ## 🎓 Education
 
 - **B.Sc. Information Technology (Programming)** — Ettevõtluskõrgkool Mainor, Tallinn (2017 – 2021)
@@ -122,6 +109,6 @@ Russian (native) · Ukrainian (native) · English (intermediate) · Estonian (be
 
 <div align="center">
 
-📄 **[Open my CV](https://dmytrotrutenko.github.io/dt-kessel/)** · 📬 **[dmytro.trutenko@gmail.com](mailto:dmytro.trutenko@gmail.com)**
+📄 **[Open my CV](https://dmytrotrutenko.github.io/dmytrotrutenko/)** · 📬 **[dmytro.trutenko@gmail.com](mailto:dmytro.trutenko@gmail.com)**
 
 </div>
