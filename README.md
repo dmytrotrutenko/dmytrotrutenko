@@ -93,7 +93,7 @@ I like improving performance, structuring codebases and working in cross-functio
   **Stack:** React 18, TypeScript, Vite, Tailwind CSS, Supabase (Postgres, PostgREST, RLS).
 - **[Architectural Relighting Experiments](https://github.com/dmytrotrutenko/architectural-relighting-experiments)** — An evaluation of image-relighting tools for changing light while preserving architectural scene geometry.<br>
   **Tools:** FLUX.2 Klein, Qwen-Image-Edit Relight LoRA, IC-Light, ComfyUI.
-- **[Social-React](https://github.com/dmytrotrutenko/Social-React)** — A React-based social network project, “Duckbook.” [Demo](https://dmytrotrutenko.github.io/Social-React/)<br>
+- **[Social-React](https://github.com/dmytrotrutenko/Social-React)** — A React-based social network project, “Duckbook.”<br>
   **Stack:** React 16, Redux, Redux Thunk, React Router, Axios.
 - **[educake](https://github.com/dmytrotrutenko/educake)** — A multilingual web app aggregating higher-education institutions in Estonia. [Demo](https://dmytrotrutenko.github.io/educake/)<br>
   **Stack:** React 16, React Router, Bootstrap 4, Sass, Axios, counterpart, react-translate-component.
